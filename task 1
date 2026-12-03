@@ -1,0 +1,24 @@
+import java.util.Scanner;
+
+public class Main {
+
+    public static void  main (String[] args) {
+     Scanner sc = new Scanner(System.in);
+     int envelopeWight = 114;
+     int envelopeLenght = 162;
+
+     System.out.println("Enter the postcard height in mm");
+     int cardHeight = sc.nextInt();
+     System.out.println("Enter the postcard length in mm");
+     int cardLength = sc.nextInt();
+
+     if (envelopeWight > cardHeight && envelopeLenght > cardLength) {
+         System.out.println("The postcard size is good");
+     } else {
+         System.out.println("Buy a new postcard. It doesn't fit in.");
+     }
+
+
+    }
+
+}
