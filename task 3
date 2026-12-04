@@ -1,0 +1,20 @@
+import java.util.Scanner;
+
+public class Main {
+
+    public static void  main (String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter a number");
+        int dayOff = sc.nextInt();
+
+        switch (dayOff){
+            case 6, 7, 13, 14, 20, 21, 27, 28 -> System.out.println("DayOff");
+            default -> System.out.println("Work!");
+        }
+
+
+
+    }
+
+}
